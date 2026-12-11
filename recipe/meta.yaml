@@ -1,6 +1,6 @@
 {% set name = "tiatoolbox" %}
-{% set version = "2.1.3" %}
-{% set python_min = "3.11" %}
+{% set version = "2.2.1" %}
+{% set python_min = "3.12" %}
 
 
 package:
